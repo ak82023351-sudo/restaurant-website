@@ -1,0 +1,39 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    direction: rtl;
+    background: #f4f4f4;
+}
+
+header {
+    background: #c0392b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.offers, .contact {
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+form input, form textarea {
+    width: 100%;
+    margin: 5px 0;
+    padding: 10px;
+}
+
+button {
+    background: #c0392b;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+}
